@@ -1,0 +1,9 @@
+tensorflow==2.15.0
+numpy==1.26.4
+pandas==3.0.6
+pillow==13.0.0
+matplotlib==3.11.2
+scikit-learn==1.9.1
+opencv-python-headless==4.11.0.86
+ipykernel
+nbconvert
