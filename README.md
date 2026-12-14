@@ -6,11 +6,11 @@ I trained several models on the German Traffic Sign Recognition Benchmark (43 cl
 
 ## Links
 
-- Report: [PDF](report/ece5831-2026-final-project-report.pdf) / [Google Drive](DRIVE_REPORT_LINK)
-- Slides: [PPTX](presentation/ece5831-final-project-slides.pptx) / [Google Drive](DRIVE_PRESENTATION_LINK)
-- Presentation video: [Google Drive](DRIVE_PRESENTATION_LINK)
-- Dataset: [Google Drive](DRIVE_DATASET_LINK)
-- Full Drive folder: [ece5831-2026-final-project](DRIVE_FOLDER_LINK)
+- Report: [PDF](report/ece5831-2026-final-project-report.pdf) / [Google Drive](https://drive.google.com/drive/folders/1QLuQ1yUmO9ktuXUvVITytLHiDuRwSnw5)
+- Slides: [PPTX](presentation/ece5831-final-project-slides.pptx) / [Google Drive](https://drive.google.com/drive/folders/1QLuQ1yUmO9ktuXUvVITytLHiDuRwSnw5)
+- Presentation video: [Google Drive](https://drive.google.com/drive/folders/1QLuQ1yUmO9ktuXUvVITytLHiDuRwSnw5)
+- Dataset: [Google Drive](https://drive.google.com/drive/folders/1QLuQ1yUmO9ktuXUvVITytLHiDuRwSnw5)
+- Full Drive folder: [ece5831-2026-final-project](https://drive.google.com/drive/folders/1QLuQ1yUmO9ktuXUvVITytLHiDuRwSnw5)
 - Demo video: none
 
 ## Running it
